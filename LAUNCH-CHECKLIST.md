@@ -1,0 +1,13 @@
+# VÄNTÉ Launch Checklist
+- Replace every labeled visual placeholder with approved art-directed assets.
+- Connect product/variant/inventory source of truth.
+- Implement secure authentication and server-enforced Private/Atelier access.
+- Connect payment gateway and test successful, failed, abandoned and refunded orders.
+- Configure shipping zones, taxes, returns and transactional emails.
+- Add legal pages: privacy, terms, returns, shipping, cookies as applicable.
+- Accessibility audit: keyboard, screen reader, contrast, focus, motion.
+- Performance audit on low-end mobile and slow networks.
+- SEO: canonical URLs, sitemap, robots, structured product data, OG images.
+- Analytics only after consent/legal requirements are resolved.
+- Cross-browser/device QA.
+- Backup, monitoring, error tracking and rollback plan.
